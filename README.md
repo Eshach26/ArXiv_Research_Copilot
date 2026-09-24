@@ -25,6 +25,10 @@ The system covers two paths through the same underlying pipeline:
 - **Upload mode** — drop in any PDF and query it the same way, chunked and embedded in memory for the session only
 
 ---
+## Live App
+
+https://arxiv-research-copilot.streamlit.app/
+- - -
 
 ## The Problem
 
